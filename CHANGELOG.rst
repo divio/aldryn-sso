@@ -2,6 +2,12 @@
 Changelog
 =========
 
+2.1.1 (2026-11-27)
+==================
+
+* Fixed user links in the `AldrynCloudSpace` Django admin list.
+* Fixed the `AldrynCloudSpace` Django admin list crash on project with a custom user
+  model.
 
 2.1.0 (2022-04-06)
 ==================
